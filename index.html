@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nacho Dacal - Creador digital multidisciplinario. Edición de video, diseño, programación, blockchain, NFTs, bots IA y automatización. 16 años de experiencia.">
+    <meta name="keywords" content="nacho web3, nachoweb3, edición video, diseño, programación, blockchain, NFTs, bots IA, automatización, marketing digital">
+    <meta name="author" content="Nacho Dacal">
+
+    <title>Nacho Dacal | Nachoweb3 - Portfolio Digital Premium</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">NACHO_WEB3<span>.</span></div>
+        </div>
+    </div>
+
+    <!-- ========== THEME TOGGLE ========== -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+        <i class="fas fa-moon moon-icon"></i>
+        <i class="fas fa-sun sun-icon"></i>
+    </button>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-text">NACHO_WEB3</span>
+                    <span class="logo-dot">.</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#tienda" class="nav-link">Tienda</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="#contacto" class="btn-primary">Contratar Ahora</a>
+                    <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>Experto Digital Premium</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Transformo <span class="gradient-text">Ideas Digitales</span><br>
+                    en Realidades Épicas
+                </h1>
+
+                <p class="hero-subtitle">
+                    Soy <strong>Nachoweb3</strong>, creador digital multidisciplinario. Desde edición de video cinematográfica
+                    hasta desarrollo blockchain, bots con IA, webs y diseños únicos. Tu visión, mi ejecución.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#servicios" class="btn-primary btn-large">
+                        Ver Servicios
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#portfolio" class="btn-secondary btn-large">
+                        Explorar Portfolio
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Proyectos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfacción</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">16</div>
+                        <div class="stat-label">Años Exp.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Disponible</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <i class="fas fa-video"></i>
+                            <span>Video Pro</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fas fa-code"></i>
+                            <span>Dev Expert</span>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <i class="fab fa-bitcoin"></i>
+                            <span>Crypto</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="section-label">Sobre Mí</div>
+                    <h2 class="section-title">
+                        Creatividad + Tecnología =<br>
+                        <span class="gradient-text">Resultados Extraordinarios</span>
+                    </h2>
+                    <p class="section-description">
+                        Soy <strong>Nacho Dacal</strong>, también conocido como <strong>Nachoweb3</strong>.
+                        Con 16 años de experiencia como creador digital multidisciplinario, domino desde la edición
+                        de video cinematográfica hasta desarrollo blockchain, bots con IA, webs y diseños únicos.
+                        Tu visión, mi ejecución.
+                    </p>
+
+                    <div class="skills-showcase">
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>Programación</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-film"></i>
+                            <span>Creación de Contenido</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Inteligencia Artificial</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-palette"></i>
+                            <span>Diseño</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Marketing Digital</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-users"></i>
+                            <span>Gestión de Comunidades</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cogs"></i>
+                            <span>Automatizaciones</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-microphone"></i>
+                            <span>Grabaciones de Voz</span>
+                        </div>
+                    </div>
+
+                    <a href="#contacto" class="btn-primary">
+                        Trabajemos Juntos
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="servicios" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Servicios</div>
+                <h2 class="section-title">
+                    ¿Qué Puedo Hacer <span class="gradient-text">Por Ti?</span>
+                </h2>
+                <p class="section-description">
+                    Soluciones digitales de nivel empresarial, personalizadas para tus necesidades
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servicio 1: Video -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Edición de Video Profesional</h3>
+                    <p class="service-description">
+                        Edición cinematográfica, color grading avanzado, motion graphics y efectos visuales.
+                        Desde vlogs hasta publicidad de alto impacto.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Adobe Premiere Pro / DaVinci Resolve</li>
+                        <li><i class="fas fa-check"></i> Color Grading Profesional</li>
+                        <li><i class="fas fa-check"></i> Motion Graphics & VFX</li>
+                        <li><i class="fas fa-check"></i> Edición Rápida 24-48h</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 2: Logos -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3 class="service-title">Diseño de Logos & Branding</h3>
+                    <p class="service-description">
+                        Identidades visuales únicas que cuentan historias. Desde startups hasta
+                        empresas consolidadas. Tu marca merece destacar.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Logo + Variaciones</li>
+                        <li><i class="fas fa-check"></i> Manual de Marca Completo</li>
+                        <li><i class="fas fa-check"></i> Vectores Editables (AI/EPS/SVG)</li>
+                        <li><i class="fas fa-check"></i> Revisiones Ilimitadas</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 3: Tatuajes -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="service-title">Diseño de Tatuajes Personalizados</h3>
+                    <p class="service-description">
+                        Arte corporal único y significativo. Diseños originales adaptados a tu estilo,
+                        desde minimalistas hasta realistas.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Diseño 100% Original</li>
+                        <li><i class="fas fa-check"></i> Bocetos Detallados</li>
+                        <li><i class="fas fa-check"></i> Adaptable a Cualquier Zona</li>
+                        <li><i class="fas fa-check"></i> Archivos Imprimibles HD</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 4: Programación -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Programación & Desarrollo</h3>
+                    <p class="service-description">
+                        Desarrollo full-stack, APIs, automatizaciones y soluciones a medida.
+                        JavaScript, Python, Node.js, React y más.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Aplicaciones Web/Móviles</li>
+                        <li><i class="fas fa-check"></i> APIs REST & GraphQL</li>
+                        <li><i class="fas fa-check"></i> Integraciones & Webhooks</li>
+                        <li><i class="fas fa-check"></i> Código Limpio & Documentado</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 5: Webs -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">Creación de Webs Premium</h3>
+                    <p class="service-description">
+                        Sitios web modernos, rápidos y optimizados para conversión. Landing pages,
+                        portfolios, tiendas online y más.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Diseño Responsive</li>
+                        <li><i class="fas fa-check"></i> SEO Optimizado</li>
+                        <li><i class="fas fa-check"></i> Hosting & Dominio Gratis 1 año</li>
+                        <li><i class="fas fa-check"></i> Soporte Post-Lanzamiento</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 6: Cripto/Blockchain -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fab fa-bitcoin"></i>
+                    </div>
+                    <h3 class="service-title">Cripto, NFTs & Blockchain</h3>
+                    <p class="service-description">
+                        Smart contracts, creación de NFTs, tokenización, DApps y consultoría blockchain.
+                        El futuro es descentralizado.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Smart Contracts (Solidity)</li>
+                        <li><i class="fas fa-check"></i> Creación/Mint de NFTs</li>
+                        <li><i class="fas fa-check"></i> DApps & Web3</li>
+                        <li><i class="fas fa-check"></i> Consultoría Crypto</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 7: Bots IA -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="service-title">Bots Automáticos con IA</h3>
+                    <p class="service-description">
+                        Automatización inteligente para redes sociales, atención al cliente, scraping,
+                        trading y más. Ahorra tiempo y escala tu negocio.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Chatbots IA (GPT/Claude)</li>
+                        <li><i class="fas fa-check"></i> Bots Redes Sociales</li>
+                        <li><i class="fas fa-check"></i> Automatización Workflows</li>
+                        <li><i class="fas fa-check"></i> Web Scraping & Data Mining</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 8: Videos Automáticos -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="service-title">Videos Automáticos con IA</h3>
+                    <p class="service-description">
+                        Generación automática de contenido para YouTube, TikTok, Instagram.
+                        Scripts IA + edición automatizada = contenido infinito.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Generación Scripts IA</li>
+                        <li><i class="fas fa-check"></i> Edición Automática</li>
+                        <li><i class="fas fa-check"></i> Voces IA Realistas</li>
+                        <li><i class="fas fa-check"></i> Publicación Programada</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 9: Manualidades -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 class="service-title">Manualidades & Artesanía</h3>
+                    <p class="service-description">
+                        Creaciones artesanales únicas: cuadros personalizados, decoración, regalos especiales
+                        y productos hechos a mano con amor.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Cuadros Personalizados</li>
+                        <li><i class="fas fa-check"></i> Decoración Única</li>
+                        <li><i class="fas fa-check"></i> Regalos Especiales</li>
+                        <li><i class="fas fa-check"></i> Envío Nacional/Internacional</li>
+                    </ul>
+                    <a href="#contacto" class="service-link">
+                        Solicitar Presupuesto <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO SECTION ========== -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Portfolio</div>
+                <h2 class="section-title">
+                    Proyectos que <span class="gradient-text">Hablan por Sí Mismos</span>
+                </h2>
+                <p class="section-description">
+                    Una selección de mi trabajo más reciente y destacado
+                </p>
+            </div>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+                <button class="filter-btn" data-filter="design">Diseño</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="crypto">Crypto</button>
+                <button class="filter-btn" data-filter="bots">Bots IA</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Portfolio items will be injected via JavaScript -->
+            </div>
+
+            <div class="portfolio-cta">
+                <p>¿Listo para crear algo increíble juntos?</p>
+                <a href="#contacto" class="btn-primary btn-large">
+                    Empecemos Tu Proyecto
+                    <i class="fas fa-rocket"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SHOP SECTION ========== -->
+    <section id="tienda" class="shop-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Tienda</div>
+                <h2 class="section-title">
+                    Paquetes & <span class="gradient-text">Productos Digitales</span>
+                </h2>
+                <p class="section-description">
+                    Servicios pre-diseñados listos para comprar. Calidad garantizada.
+                </p>
+            </div>
+
+            <div class="shop-grid" id="shopGrid">
+                <!-- Shop items will be injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== REVIEWS SECTION ========== -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Testimonios</div>
+                <h2 class="section-title">
+                    Lo Que Dicen <span class="gradient-text">Mis Clientes</span>
+                </h2>
+                <p class="section-description">
+                    +500 clientes satisfechos en todo el mundo
+                </p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card" data-aos="fade-up">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">María González</h4>
+                            <p class="review-role">CEO, TechStartup</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Nacho transformó completamente nuestra presencia digital. El video promocional
+                        que creó generó un aumento del 300% en conversiones. Profesional, rápido y creativo."
+                    </p>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">Carlos Ruiz</h4>
+                            <p class="review-role">Fundador, CryptoVentures</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Necesitábamos un smart contract para nuestro proyecto NFT. Nacho lo desarrolló
+                        en tiempo récord, seguro y optimizado. Su conocimiento en blockchain es impresionante."
+                    </p>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">Laura Martínez</h4>
+                            <p class="review-role">Influencer, 500K seguidores</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "El bot de automatización para Instagram que creó Nacho me ahorra 10 horas semanales.
+                        Ahora puedo enfocarme en crear contenido mientras el bot gestiona mi comunidad."
+                    </p>
+                </div>
+
+                <div class="review-card" data-aos="fade-up">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">Javier López</h4>
+                            <p class="review-role">Dueño, Studio Tattoo</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Sus diseños de tatuajes son increíbles. Cada pieza es única y perfectamente adaptada
+                        a lo que el cliente pide. Mis clientes siempre quedan fascinados con sus bocetos."
+                    </p>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">Ana Torres</h4>
+                            <p class="review-role">Directora Marketing, FashionBrand</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "El logo y la identidad visual que Nacho diseñó para nuestra marca es simplemente
+                        perfecta. Capturó nuestra esencia a la primera. Un verdadero profesional."
+                    </p>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="review-info">
+                            <h4 class="review-name">Miguel Sánchez</h4>
+                            <p class="review-role">YouTuber, 2M suscriptores</p>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "El sistema de generación automática de videos que desarrolló me permite subir
+                        contenido diario sin esfuerzo. Mis vistas se han triplicado. ¡Impresionante!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">FAQ</div>
+                <h2 class="section-title">
+                    Preguntas <span class="gradient-text">Frecuentes</span>
+                </h2>
+                <p class="section-description">
+                    Resuelve tus dudas antes de empezar
+                </p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuánto tiempo tardas en completar un proyecto?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Depende del tipo de proyecto. Videos simples: 24-48h. Webs completas: 5-10 días.
+                            Proyectos blockchain: 2-4 semanas. Siempre cumplo plazos acordados.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Ofreces revisiones ilimitadas?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Incluyo 3 rondas de revisiones en todos mis servicios. Para proyectos de diseño
+                            (logos, branding), las revisiones son ilimitadas hasta tu satisfacción total.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Trabajas con clientes internacionales?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            ¡Por supuesto! Trabajo con clientes de todo el mundo. Acepto pagos via PayPal,
+                            Stripe, criptomonedas y transferencias internacionales.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si no estoy satisfecho con el resultado?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Tu satisfacción es mi prioridad. Si algo no cumple tus expectativas, trabajaré
+                            contigo hasta que estés 100% feliz. Garantía de calidad o devolución.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Puedes ayudarme si no sé exactamente qué necesito?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            ¡Absolutamente! Ofrezco sesiones de consultoría gratis donde analizamos tu proyecto
+                            y te recomiendo la mejor solución. No estás solo en esto.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Ofreces soporte post-proyecto?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Sí. Todos mis proyectos incluyen 30 días de soporte gratis. Después, puedes contratar
+                            planes de mantenimiento mensuales si lo necesitas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Planes</div>
+                <h2 class="section-title">
+                    Elige el Plan <span class="gradient-text">Perfecto para Ti</span>
+                </h2>
+                <p class="section-description">
+                    Precios transparentes y flexibles
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan Starter -->
+                <div class="pricing-card" data-aos="fade-up">
+                    <div class="pricing-badge">Freelancers</div>
+                    <h3 class="pricing-title">Starter</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">299</span>
+                        <span class="price-period">/proyecto</span>
+                    </div>
+                    <p class="pricing-description">
+                        Perfecto para proyectos pequeños y pruebas
+                    </p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 Servicio a elección</li>
+                        <li><i class="fas fa-check"></i> 2 Revisiones</li>
+                        <li><i class="fas fa-check"></i> Entrega en 7 días</li>
+                        <li><i class="fas fa-check"></i> Soporte 15 días</li>
+                        <li><i class="fas fa-times"></i> Consultoría estratégica</li>
+                        <li><i class="fas fa-times"></i> Soporte prioritario</li>
+                    </ul>
+                    <a href="#contacto" class="btn-secondary btn-large">
+                        Contratar Ahora
+                    </a>
+                </div>
+
+                <!-- Plan Professional (Featured) -->
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-badge">Más Popular</div>
+                    <h3 class="pricing-title">Professional</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">799</span>
+                        <span class="price-period">/proyecto</span>
+                    </div>
+                    <p class="pricing-description">
+                        Ideal para negocios y emprendedores serios
+                    </p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 3 Servicios combinados</li>
+                        <li><i class="fas fa-check"></i> Revisiones ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Entrega en 5 días</li>
+                        <li><i class="fas fa-check"></i> Soporte 30 días</li>
+                        <li><i class="fas fa-check"></i> Consultoría estratégica</li>
+                        <li><i class="fas fa-times"></i> Soporte prioritario 24/7</li>
+                    </ul>
+                    <a href="#contacto" class="btn-primary btn-large">
+                        Contratar Ahora
+                    </a>
+                </div>
+
+                <!-- Plan Enterprise -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-badge">Empresas</div>
+                    <h3 class="pricing-title">Enterprise</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">1999</span>
+                        <span class="price-period">/mes</span>
+                    </div>
+                    <p class="pricing-description">
+                        Solución completa para empresas y marcas
+                    </p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Todos los servicios ilimitados</li>
+                        <li><i class="fas fa-check"></i> Revisiones ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Entrega express 24-48h</li>
+                        <li><i class="fas fa-check"></i> Soporte ilimitado</li>
+                        <li><i class="fas fa-check"></i> Consultoría estratégica</li>
+                        <li><i class="fas fa-check"></i> Soporte prioritario 24/7</li>
+                    </ul>
+                    <a href="#contacto" class="btn-secondary btn-large">
+                        Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p><i class="fas fa-info-circle"></i> Todos los planes incluyen archivos fuente y derechos de uso comercial</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-label">Contacto</div>
+                    <h2 class="section-title">
+                        Hablemos de Tu <span class="gradient-text">Próximo Proyecto</span>
+                    </h2>
+                    <p class="section-description">
+                        Estoy disponible para proyectos freelance, colaboraciones y consultas.
+                        Respondo en menos de 24 horas.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Email</h4>
+                                <p>money4youbabe@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>WhatsApp</h4>
+                                <p>+34 640 943 669</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Telegram</h4>
+                                <p>@nacho_web3</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://instagram.com/nacho_web3" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/nacho_web3" target="_blank" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/nachodacal" target="_blank" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/nachoweb3" target="_blank" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://discord.gg/nachoweb3" target="_blank" class="social-link" aria-label="Discord">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/money4youbabe@gmail.com" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Servicio Interesado</label>
+                            <select id="service" name="service" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="video">Edición de Video</option>
+                                <option value="logo">Diseño de Logos</option>
+                                <option value="tattoo">Diseño de Tatuajes</option>
+                                <option value="programming">Programación</option>
+                                <option value="web">Creación de Webs</option>
+                                <option value="crypto">Cripto/NFTs/Blockchain</option>
+                                <option value="bots">Bots Automáticos IA</option>
+                                <option value="autovideos">Videos Automáticos IA</option>
+                                <option value="crafts">Manualidades</option>
+                                <option value="other">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Presupuesto Estimado</label>
+                            <select id="budget" name="budget" required>
+                                <option value="">Selecciona rango</option>
+                                <option value="<500">Menos de $500</option>
+                                <option value="500-1000">$500 - $1,000</option>
+                                <option value="1000-3000">$1,000 - $3,000</option>
+                                <option value="3000+">Más de $3,000</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="message">Cuéntame sobre tu proyecto</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-large">
+                            Enviar Mensaje
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">NACHO_WEB3</span>
+                        <span class="logo-dot">.</span>
+                    </div>
+                    <p class="footer-description">
+                        Creador digital multidisciplinario desde 2009. Transformando ideas en experiencias
+                        digitales excepcionales con 16 años de experiencia.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/nacho_web3" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/nacho_web3" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://linkedin.com/in/nachodacal" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/nachoweb3" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://discord.gg/nachoweb3" target="_blank" class="social-link"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#servicios">Edición de Video</a></li>
+                        <li><a href="#servicios">Diseño de Logos</a></li>
+                        <li><a href="#servicios">Diseño de Tatuajes</a></li>
+                        <li><a href="#servicios">Programación</a></li>
+                        <li><a href="#servicios">Creación de Webs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Explora</h4>
+                    <ul class="footer-links">
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#tienda">Tienda</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Recibe tips, recursos y ofertas exclusivas</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nacho Dacal - Nachoweb3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacidad</a>
+                    <a href="#">Términos</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
